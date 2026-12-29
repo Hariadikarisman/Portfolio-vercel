@@ -1441,3 +1441,20 @@
     font-size: 0.9rem;
   }
 }
+
+.featured__more {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;              /* jarak antara teks dan logo, dan antar logo */
+}
+
+.featured__more-link {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+  transition: transform 0.2s ease;
+}
+
+.featured__more-link:hover {
+  transform: translateY(-1px) scale(1.1);
+}
