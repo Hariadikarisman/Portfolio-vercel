@@ -1,20 +1,20 @@
 :root {
-  --bg: #eef1f5;
-  --bg-elevated: #f7f8fb;
-  --ink: #0e1116;
-  --ink-soft: #4a5563;
-  --ink-faint: #8b95a5;
-  --line: rgba(14, 17, 22, 0.1);
+  --bg: #f4f1eb;
+  --bg-elevated: #fbf8f3;
+  --ink: #121212;
+  --ink-soft: #4b4a47;
+  --ink-faint: #8a8680;
+  --line: rgba(18, 18, 18, 0.09);
   --accent: #e84e1b;
   --accent-soft: rgba(232, 78, 27, 0.12);
   --forest: #1f4d3a;
-  --mist: #d7dee8;
+  --mist: #e3ddd4;
   --white: #ffffff;
-  --radius-sm: 10px;
-  --radius-md: 18px;
-  --radius-lg: 28px;
-  --max: 1200px;
-  --nav-h: 72px;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+  --max: 1220px;
+  --nav-h: 88px;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --font-display: "Syne", sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
@@ -50,9 +50,20 @@ body::before {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(ellipse 80% 55% at 12% -10%, rgba(232, 78, 27, 0.14), transparent 55%),
-    radial-gradient(ellipse 60% 45% at 92% 8%, rgba(31, 77, 58, 0.12), transparent 50%),
-    radial-gradient(ellipse 50% 40% at 70% 100%, rgba(215, 222, 232, 0.9), transparent 60%);
+    radial-gradient(ellipse 70% 50% at 8% -8%, rgba(232, 78, 27, 0.16), transparent 52%),
+    radial-gradient(ellipse 50% 40% at 96% 4%, rgba(31, 77, 58, 0.1), transparent 48%),
+    radial-gradient(ellipse 45% 35% at 72% 108%, rgba(227, 221, 212, 0.85), transparent 58%);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.28;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 #root {

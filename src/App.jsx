@@ -6,6 +6,13 @@ const PROFILE = "/asset/portfolio-hari.png";
 const RESUME =
   "https://drive.google.com/file/d/1IU3yDcPCc62y6H6d8PjvyAPvfwANmJPv/view?usp=sharing";
 const EMAIL = "mailto:hariadikarisman16@gmail.com";
+const QUOTE_MAIL =
+  "mailto:hariadikarisman16@gmail.com?subject=" +
+  encodeURIComponent("Project quote request — Landing page / UI design") +
+  "&body=" +
+  encodeURIComponent(
+    "Hi Hariadi,\n\nI'd like a quote for a project.\n\nProject type:\nGoal / timeline:\nBudget range (optional):\n\nThanks!"
+  );
 const LINKEDIN = "https://linkedin.com/in/hariadikarisman";
 
 const FIGMA_NUSANTARA =
@@ -20,8 +27,12 @@ const PODTASKER =
 const TIME_TREE = 
   "https://www.figma.com/design/6LxcKl871foBzPJbtXFJ5F/Time-tree-redesign-app?node-id=1-69&p=f&t=lBSYzeVcQnFA1Vx8-0";
 
-const DIZIMON = 
-  "https://www.figma.com/design/mASwPflelno2Kn0lng1Eld/DIZIMON-%E2%80%94-Homepage-Design?node-id=89-949&t=MniyaVeHgdMkgnRS-1";
+const COMONCENTZ = 
+  "https://www.figma.com/design/PxcpZejRh8o0MVjpbSokmV/comoncentz?node-id=0-1&t=t5A1h1gKriQ3hs2v-1";
+
+// TODO: replace with Dizimon dashboard Figma URL
+const DIZIMON_DASHBOARD = 
+  "https://www.figma.com/design/p5aZbXRMR4ynYPvpz5oxhU/Dashboard-dizimon?node-id=0-1&t=73uyZgtKDOldyr7C-1";
 
 const FINANCE = 
   "https://www.figma.com/design/Uf4Cs9TRxgR0xdWEVW8HGU/Reel-Unlimited---Fintech-Startup-Landing-Page?node-id=0-1&t=U11gp6ZbqbeAYS6G-1";
@@ -39,7 +50,7 @@ const SARALAM =
   "https://dribbble.com/shots/24512226-Redesign-website-saralam-ai";
 
 const COPY = 
-  "https://www.figma.com/design/eF2bv5uhtanEltuIxbgtRj/Untitled?node-id=0-1&t=hLo36Mt3Qsxa1xA4-1";
+  "https://www.figma.com/design/eF2bv5uhtanEltuIxbgtRj/Digital-agency?node-id=0-1&t=F3wvaOr2JLwroZoD-1";
 
 const INTERIOR = 
   "https://www.figma.com/design/ykxSeu9cL5HNgm6CmbPDkw/NORTHLINE-%E2%80%94-Interior-Design-Studio?node-id=2-4&t=u8XlqWaCKCwn5dST-1";
@@ -68,9 +79,9 @@ const FEATURED = [
     href: WEB3,
   },
   {
-    title: "Agency digital product",
-    image: "/asset/dizimon.png",
-    href: DIZIMON,
+    title: "Stablecoin web landing page",
+    image: "/asset/stable.png",
+    href: COMONCENTZ,
   },
   {
     title: "Finance product app",
@@ -82,33 +93,50 @@ const FEATURED = [
 const PROJECTS = [
   {
     id: "01",
+    title: "Dizimon dashboard",
+    subtitle: "Product dashboard design",
+    description:
+      "A clean operations dashboard for Dizimon — overview metrics, activity trends, and team workflows in one focused workspace. Designed for clarity at a glance and fast daily use.",
+    image: "/asset/dizimon-dashboard.svg",
+    // Replace with your final screenshot: "/asset/dizimon-dashboard.png"
+    tags: ["Dashboard", "SaaS", "Product UI"],
+    badge: "Dashboard",
+    variant: "dashboard",
+    figma: DIZIMON_DASHBOARD,
+    site: "https://dizi-dashboard.vercel.app/", // TODO: add live site URL
+  },
+  {
+    id: "02",
     title: "Interior design agency",
     description:
       "Transform your space with thoughtful interior design that blends functionality, timeless aesthetics, and personalized details to create beautiful spaces that feel truly yours.",
     image: "/asset/8.png",
     tags: ["Agency", "Interior", "Design"],
     figma: INTERIOR,
+    site: "https://northline-id.vercel.app/", // TODO: add live site URL
   },
   {
-    id: "02",
+    id: "03",
     title: "Copytide",
     description:
       "Helping digital agencies deliver powerful, conversion-focused copy that strengthens brands and drives measurable results.",
     image: "/asset/featured-crypto-finance.png",
     tags: ["Landing page", "Agency", "Conversion"],
     figma: COPY,
+    site: "", // TODO: add live site URL
   },
   {
-    id: "03",
+    id: "04",
     title: "Time tree app",
     description:
       "A smart scheduling platform that helps you organize events, collaborate with teams, and stay ahead of every commitment.",
     image: "/asset/featured-product-visual.png",
     tags: ["Mobile", "Productivity", "SaaS"],
     figma: TIME_TREE,
+    site: "https://time-tree-app.vercel.app/", // TODO: add live site URL
   },
   {
-    id: "04",
+    id: "05",
     title: " Maison luxury design",
     // badge: "New design",
     description:
@@ -116,24 +144,27 @@ const PROJECTS = [
     image: "/asset/maison lux.png",
     tags: ["Luxury", "Web", "Brand"],
     figma: MAISON,
+    site: "https://luxury-maison.vercel.app/", // TODO: add live site URL
   },
   {
-    id: "05",
+    id: "06",
     title: "Finance & invest",
     description:
       "Manage your finances and grow your investments with powerful tools designed for smarter financial decisions.",
     image: "/asset/featured-crypto-card.png",
     tags: ["Fintech", "Landing page"],
     figma: FINANCE,
+    site: "", // TODO: add live site URL
   },
   {
-    id: "06",
+    id: "07",
     title: "Wonderful Indonesia Destinations",
     description:
       "Discover the beauty of Indonesia and explore unforgettable destinations, hidden gems, rich cultures, and breathtaking experiences across the archipelago.",
     image: "/asset/nusantara.png",
     tags: ["Destination", "Indonesia"],
     figma: FIGMA_NUSANTARA,
+    site: "https://nusantara-indo.vercel.app/", // TODO: add live site URL
   },
 ];
 
@@ -169,11 +200,52 @@ function FigmaIcon() {
   );
 }
 
+function ExternalLinkIcon() {
+  return (
+    <svg
+      className="link-icon"
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+      <polyline points="15 3 21 3 21 9" />
+      <line x1="10" y1="14" x2="21" y2="3" />
+    </svg>
+  );
+}
+
+function DribbbleIcon() {
+  return (
+    <svg
+      className="dribbble-icon"
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <circle cx="12" cy="12" r="10" fill="currentColor" />
+      <path
+        d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-11.02 1.98-4.39 2.8-6.41 5.27-7.43 6.96"
+        fill="none"
+        stroke="#fff"
+        strokeWidth="1.4"
+        strokeLinecap="round"
+      />
+    </svg>
+  );
+}
+
 const TOOLS = [
   { name: "Figma", role: "Design tool" },
-  { name: "Framer", role: "Website builder" },
-  { name: "Chat GPT", role: "Brainstorming and ideation" },
-  { name: "Cursor", role: "No code developer" },
+  { name: "Framer", role: "No code developer" },
+  { name: "ChatGPT", role: "Brainstorming and ideation" },
+  { name: "Cursor", role: "AI assisted designer & developer" },
+  { name: "Claude", role: "AI assisted developer & designer" },
 ];
 
 const fadeUp = {
@@ -246,33 +318,35 @@ export default function App() {
       <motion.div className="scroll-progress" style={{ scaleX: progress }} />
 
       <header className={`nav ${scrolled ? "nav--solid" : ""}`}>
-        <div className="container nav__inner">
-          <a className="nav__brand" href="#top">
-            <img src={PROFILE} alt="" className="nav__avatar" />
-            <span>
-              <strong>Hariadi Karisman</strong>
-              <small>UI UX · Figma · Framer</small>
-            </span>
-          </a>
-          <nav className="nav__links" aria-label="Primary">
-            {NAV.map((item) => (
-              <a key={item.href} href={item.href}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
-          <a className="nav__status" href="#contact">
-            <i /> Available for work
-          </a>
-          <button
-            className={`nav__burger ${menuOpen ? "is-open" : ""}`}
-            aria-label="Menu"
-            aria-expanded={menuOpen}
-            onClick={() => setMenuOpen((v) => !v)}
-          >
-            <span />
-            <span />
-          </button>
+        <div className="container">
+          <div className="nav__bar">
+            <a className="nav__brand" href="#top">
+              <img src={PROFILE} alt="" className="nav__avatar" />
+              <span>
+                <strong>Hariadi Karisman</strong>
+                <small>UI UX · Figma · Framer</small>
+              </span>
+            </a>
+            <nav className="nav__links" aria-label="Primary">
+              {NAV.map((item) => (
+                <a key={item.href} href={item.href}>
+                  {item.label}
+                </a>
+              ))}
+            </nav>
+            <a className="nav__status" href="#contact">
+              <i /> Available for work
+            </a>
+            <button
+              className={`nav__burger ${menuOpen ? "is-open" : ""}`}
+              aria-label="Menu"
+              aria-expanded={menuOpen}
+              onClick={() => setMenuOpen((v) => !v)}
+            >
+              <span />
+              <span />
+            </button>
+          </div>
         </div>
       </header>
 
@@ -320,11 +394,20 @@ export default function App() {
                 <a href={LINKEDIN} target="_blank" rel="noreferrer">
                   LinkedIn
                 </a>
-                {" · "}
-                <a href={RESUME} target="_blank" rel="noreferrer">
+              </motion.p>
+              <motion.div className="hero__actions" variants={fadeUp}>
+                <a className="btn btn--primary" href={QUOTE_MAIL}>
+                  Get a quote
+                </a>
+                <a
+                  className="btn btn--ghost"
+                  href={RESUME}
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   Download CV
                 </a>
-              </motion.p>
+              </motion.div>
             </motion.div>
 
             <motion.aside
@@ -374,12 +457,25 @@ export default function App() {
 
         <section className="featured" id="work">
           <div className="container">
-            <div className="section-head">
-              <p className="eyebrow">Featured visuals</p>
-              <h2>
-                My exploration
-                <em> what i designed</em>
-              </h2>
+            <div className="featured__head">
+              <div className="section-head">
+                <p className="eyebrow">Featured visuals</p>
+                <h2>
+                  My exploration
+                  <em> what i designed</em>
+                </h2>
+              </div>
+              <a
+                className="featured__more"
+                href="https://dribbble.com/hariadi16"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>For more design</span>
+                <DribbbleIcon />
+                <span>For more design</span>
+                <DribbbleIcon />
+              </a>
             </div>
           </div>
           <div
@@ -418,54 +514,93 @@ export default function App() {
               <p className="eyebrow">Selected work</p>
               <h2>
                 Landing pages, SaaS, and mobile interfaces.
-                <em> Design with love</em>
               </h2>
             </div>
 
             <div className="selected__list">
-              {PROJECTS.map((project, index) => (
-                <motion.article
-                  key={project.id}
-                  className={`case ${index % 2 ? "case--flip" : ""}`}
-                  initial={{ opacity: 0, y: 36 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
-                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-                >
-                  <div className="case__text">
-                    <div className="case__meta">
-                      <span>{project.id}</span>
-                      {project.badge && <em>{project.badge}</em>}
+              {PROJECTS.map((project, index) => {
+                const isDashboard = project.variant === "dashboard";
+                const flip = !isDashboard && index % 2 === 1;
+
+                return (
+                  <motion.article
+                    key={project.id}
+                    className={`case${flip ? " case--flip" : ""}${isDashboard ? " case--dashboard" : ""}`}
+                    initial={{ opacity: 0, y: 36 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, amount: 0.2 }}
+                    transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+                  >
+                    <div className="case__text">
+                      <div className="case__meta">
+                        <span>{project.id}</span>
+                        {project.badge && <em>{project.badge}</em>}
+                      </div>
+                      <h3>{project.title}</h3>
+                      <p className="case__subtitle">
+                        {project.subtitle || "Self-initiated project"}
+                      </p>
+                      <p>{project.description}</p>
+                      <ul>
+                        {project.tags.map((tag) => (
+                          <li key={tag}>{tag}</li>
+                        ))}
+                      </ul>
+                      <div className="case__actions">
+                        <a
+                          className={`case__btn case__btn--figma${project.figma ? "" : " is-pending"}`}
+                          href={project.figma || "#"}
+                          target={project.figma ? "_blank" : undefined}
+                          rel={project.figma ? "noreferrer" : undefined}
+                          aria-disabled={!project.figma}
+                          onClick={(e) => {
+                            if (!project.figma) e.preventDefault();
+                          }}
+                        >
+                          <FigmaIcon />
+                          {project.figma ? "Open Figma file" : "Add Figma link"}
+                        </a>
+                        <a
+                          className={`case__btn case__btn--site${project.site ? "" : " is-pending"}`}
+                          href={project.site || "#"}
+                          target={project.site ? "_blank" : undefined}
+                          rel={project.site ? "noreferrer" : undefined}
+                          aria-disabled={!project.site}
+                          onClick={(e) => {
+                            if (!project.site) e.preventDefault();
+                          }}
+                        >
+                          <ExternalLinkIcon />
+                          {project.site ? "View site" : "Add site link"}
+                        </a>
+                      </div>
                     </div>
-                    <h3>{project.title}</h3>
-                    <p className="case__subtitle">Self-initiated project</p>
-                    <p>{project.description}</p>
-                    <ul>
-                      {project.tags.map((tag) => (
-                        <li key={tag}>{tag}</li>
-                      ))}
-                    </ul>
-                    {project.figma && (
-                      <a
-                        className="case__figma"
-                        href={project.figma}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <FigmaIcon />
-                        Open Figma file
-                      </a>
-                    )}
-                  </div>
-                  <div className="case__media">
-                    <img
-                      src={project.image}
-                      alt={`${project.title} — ${project.tags.join(", ")} design preview`}
-                      loading="lazy"
-                    />
-                  </div>
-                </motion.article>
-              ))}
+                    <div className="case__media">
+                      {isDashboard ? (
+                        <div className="case__browser">
+                          <div className="case__browser-bar" aria-hidden="true">
+                            <span />
+                            <span />
+                            <span />
+                            <em>dizimon.app/dashboard</em>
+                          </div>
+                          <img
+                            src={project.image}
+                            alt={`${project.title} — dashboard UI preview`}
+                            loading="lazy"
+                          />
+                        </div>
+                      ) : (
+                        <img
+                          src={project.image}
+                          alt={`${project.title} — ${project.tags.join(", ")} design preview`}
+                          loading="lazy"
+                        />
+                      )}
+                    </div>
+                  </motion.article>
+                );
+              })}
             </div>
           </div>
         </section>
